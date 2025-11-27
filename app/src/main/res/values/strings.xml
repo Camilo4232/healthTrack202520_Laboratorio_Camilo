@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">HealthTrack</string>
+
+    <!-- Laboratory Module -->
+    <string name="laboratory_module_title">Gestión de Laboratorio</string>
+    <string name="laboratory_search_title">Buscar Paciente</string>
+    <string name="laboratory_history_title">Historial de Laboratorio</string>
+    <string name="laboratory_register_title">Registrar Resultado</string>
+    <string name="laboratory_detail_title">Detalle del Resultado</string>
+
+    <!-- Search -->
+    <string name="lab_search_patient">Buscar Paciente</string>
+    <string name="lab_patient_document">Documento de Identidad</string>
+    <string name="lab_btn_search">BUSCAR PACIENTE</string>
+    <string name="lab_btn_view_history">VER HISTORIAL DE LABORATORIO</string>
+    <string name="lab_patient_info">Información del Paciente</string>
+
+    <!-- History -->
+    <string name="lab_filter_all">Todos</string>
+    <string name="lab_filter_active">Activos</string>
+    <string name="lab_filter_inactive">Inactivos</string>
+    <string name="lab_no_results">No hay resultados disponibles</string>
+
+    <!-- Register -->
+    <string name="lab_step1_title">Paso 1: Seleccionar Examen</string>
+    <string name="lab_step2_title">Paso 2: Ingresar Resultado</string>
+    <string name="lab_select_treatment">Seleccionar Examen de Laboratorio</string>
+    <string name="lab_result_value">Valor del Resultado</string>
+    <string name="lab_result_hint">Ejemplo: GLUCOSA 95 MG/DL</string>
+    <string name="lab_btn_register">REGISTRAR RESULTADO</string>
+    <string name="lab_uppercase_note">* El valor se almacenará automáticamente en MAYÚSCULAS</string>
+
+    <!-- Detail -->
+    <string name="lab_detail_info">Información del Resultado</string>
+    <string name="lab_detail_date">Fecha:</string>
+    <string name="lab_detail_treatment">Examen:</string>
+    <string name="lab_detail_value">Resultado:</string>
+    <string name="lab_detail_status">Estado:</string>
+    <string name="lab_detail_patient">Paciente:</string>
+    <string name="lab_detail_document">Documento:</string>
+
+    <!-- Recomendations -->
+    <string name="lab_recomendations_title">Recomendaciones Clínicas</string>
+    <string name="lab_btn_add_recomendation">+ Agregar</string>
+    <string name="lab_no_recomendations">No hay recomendaciones registradas</string>
+    <string name="lab_recomendation_hint">Ingrese la recomendación clínica</string>
+    <string name="lab_recomendation_input">Recomendación</string>
+
+    <!-- Actions -->
+    <string name="lab_actions_title">Acciones</string>
+    <string name="lab_btn_edit">EDITAR RESULTADO</string>
+    <string name="lab_btn_inactivate">INACTIVAR RESULTADO</string>
+    <string name="lab_btn_confirm">CONFIRMAR</string>
+    <string name="lab_btn_cancel">CANCELAR</string>
+
+    <!-- Status -->
+    <string name="lab_status_active">ACTIVO</string>
+    <string name="lab_status_inactive">INACTIVO</string>
+
+    <!-- Messages -->
+    <string name="lab_msg_success_register">Resultado registrado exitosamente</string>
+    <string name="lab_msg_success_update">Resultado actualizado exitosamente</string>
+    <string name="lab_msg_success_inactivate">Resultado inactivado exitosamente</string>
+    <string name="lab_msg_success_recomendation">Recomendación registrada exitosamente</string>
+    <string name="lab_msg_error_generic">Ocurrió un error. Intente nuevamente</string>
+    <string name="lab_msg_patient_not_found">Paciente no encontrado</string>
+    <string name="lab_msg_no_treatment">No hay exámenes de laboratorio disponibles</string>
+    <string name="lab_msg_confirm_inactivate">¿Está seguro de inactivar este resultado?</string>
+    <string name="lab_msg_loading">Cargando...</string>
+
+    <!-- Validation Messages -->
+    <string name="lab_val_empty_document">Debe ingresar el documento del paciente</string>
+    <string name="lab_val_empty_value">Debe ingresar un valor para el resultado</string>
+    <string name="lab_val_empty_recomendation">Debe ingresar una recomendación</string>
+    <string name="lab_val_max_length_value">El valor no puede superar 50 caracteres</string>
+    <string name="lab_val_max_length_recomendation">La recomendación no puede superar 100 caracteres</string>
+    <string name="lab_val_select_treatment">Debe seleccionar un examen de laboratorio</string>
+</resources>

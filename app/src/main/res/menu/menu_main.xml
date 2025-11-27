@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- 1. Management -->
+    <item
+        android:id="@+id/menu_management"
+        android:title="Management"
+        app:showAsAction="always">
+
+        <menu>
+            <item
+                android:id="@+id/menu_users_type"
+                android:title="Users Type" />
+            <item
+                android:id="@+id/menu_users"
+                android:title="Users" />
+            <item
+                android:id="@+id/menu_patients"
+                android:title="Patients" />
+            <item
+                android:id="@+id/menu_doctors"
+                android:title="Doctors" />
+            <item
+                android:id="@+id/menu_specialists"
+                android:title="Specialists" />
+            <item
+                android:id="@+id/menu_doctor_specialists"
+                android:title="Doctor Specialists" />
+            <item
+                android:id="@+id/menu_services_type"
+                android:title="Services" />
+            <item
+                android:id="@+id/menu_treatment_component"
+                android:title="Treatment component" />
+            <item
+                android:id="@+id/menu_medication"
+                android:title="Medication" />
+            <item
+                android:id="@+id/menu_type_feedback"
+                android:title="Type Feedback" />
+            <item
+                android:id="@+id/menu_feedback"
+                android:title="Feedback" />
+            <item
+                android:id="@+id/menu_clients"
+                android:title="Clients" />
+            <item
+                android:id="@+id/menu_plans"
+                android:title="Plans" />
+            <item
+                android:id="@+id/menu_agent"
+                android:title="Agent" />
+            <item
+                android:id="@+id/menu_affiliations"
+                android:title="Affiliations" />
+        </menu>
+    </item>
+
+    <!-- 2. Medical Processes -->
+    <item
+        android:id="@+id/menu_medical"
+        android:title="Medical Processes"
+        app:showAsAction="always">
+
+        <menu>
+            <item
+                android:id="@+id/menu_emergencies"
+                android:title="Emergencies" />
+            <item
+                android:id="@+id/menu_emergencies_process"
+                android:title="Emergencies  Process" />
+
+            <item
+                android:id="@+id/menu_appointments"
+                android:title="Appointments" />
+            <item
+                android:id="@+id/menu_treatments"
+                android:title="Treatments" />
+            <item
+                android:id="@+id/menu_invoice"
+                android:title="Invoice" />
+            <item
+                android:id="@+id/menu_laboratory"
+                android:title="Laboratory" />
+
+            <item
+                android:id="@+id/menu_prescription"
+                android:title="Prescription" />
+        </menu>
+    </item>
+
+</menu>
